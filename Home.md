@@ -7,7 +7,7 @@ Welcome to the development wiki of membraneSphere.
 
 ## membraneSphere code
 
-- [User manual](index): User manual of membraneSphere
+- [User manual](user_manual.md): User manual of membraneSphere
 
 
 
