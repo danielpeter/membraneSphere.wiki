@@ -2,4 +2,4 @@
 - [[Home]]
 
 **User manual**
-- [[user_manual.md]]
+- [[user_manual]]
