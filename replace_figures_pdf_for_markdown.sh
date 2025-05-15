@@ -45,7 +45,7 @@ echo
 echo
 
 # figures directory in USER_MANUAL
-dir=USER_MANUAL/figures
+dir=user_manual/figures
 
 for fig in "$dir"/*.pdf
 do

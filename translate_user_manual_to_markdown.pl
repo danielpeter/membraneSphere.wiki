@@ -468,14 +468,14 @@ if ( $format =~ /markdown/ ){
   print FILE $sidebar;
   close(FILE);
 
-  # header in USER_MANUAL/
+  # header in user_manual/
   #print STDOUT "creating Header ..\n";
   #$name = $outdir . '/' . "_Header.md";
   #open(FILE,">$name") or die "Couldn't open file: $name";
   #print FILE $info;
   #close(FILE);
 
-  # index in USER_MANUAL/
+  # index in user_manual/
   print STDOUT "creating index ..\n";
   $name = $outdir . '/' . "index.md";
   open(FILE,">$name") or die "Couldn't open file: $name";
@@ -498,7 +498,7 @@ if ( $format =~ /markdown/ ){
 
   # append content of index.md to manual_**.md file
   #$name = $outdir . '/' . "index.md";
-  #$name_manual = $outdir . '/' . "membraneSphere-user-manual.md";
+  #$name_manual = $outdir . '/' . "membraneSphere_user_manual.md";
   #system("cat $name_manual $name > $name_manual");
 }
 
