@@ -38,7 +38,4 @@ edit_uri_template: 'wiki/{path_noext}'
 
 # site layout
 nav:
-- Home: 'index.md'
-- User manual:
-  - User Manual: 'user_manual.md'
-
+- User Manual: 'user_manual.md'

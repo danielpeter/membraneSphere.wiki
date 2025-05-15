@@ -110,8 +110,9 @@ $sidebar .= "**Wiki**\n";
 $sidebar .= "- [[Home]]\n";
 
 # user manual
-$sidebar .= "\n";
-$sidebar .= "**User manual**\n";
+#$sidebar .= "\n";
+#$sidebar .= "**User manual**\n";
+$sidebar .= "- [User manual](user_manual)\n";
 
 # contents
 $contents = '';
@@ -136,7 +137,7 @@ foreach $name (@objects) {
   ($filename,undef) = split('.tex',$basename);
 
   # adds to sidebar
-  $sidebar .= "- [[$filename]]\n";
+  #$sidebar .= "- [[$filename]]\n";
 
   # sets new output filename
   $newfilename = $filename . $ending ;
@@ -476,25 +477,25 @@ if ( $format =~ /markdown/ ){
   #close(FILE);
 
   # index in user_manual/
-  print STDOUT "creating index ..\n";
-  $name = $outdir . '/' . "index.md";
-  open(FILE,">$name") or die "Couldn't open file: $name";
-  # title
-  print FILE "membraneSphere - User Manual\n";
-  print FILE "===========\n";
-  # pdf-version info
-  $pdfinfo = "";
-  print FILE $pdfinfo;
-  # figure
-  print FILE "![membraneSphere](figures/simulation-00300.jpg \"membraneSphere screenshot\")\n";
-  # table of contents
-  print FILE "\n**Table of Contents**\n\n";
-  print FILE $contents;
-  # info string
-  print FILE "\n\n";
-  print FILE "---\n";
-  print FILE $info;
-  close(FILE);
+  #print STDOUT "creating index ..\n";
+  #$name = $outdir . '/' . "index.md";
+  #open(FILE,">$name") or die "Couldn't open file: $name";
+  ## title
+  #print FILE "membraneSphere - User Manual\n";
+  #print FILE "===========\n";
+  ## pdf-version info
+  #$pdfinfo = "";
+  #print FILE $pdfinfo;
+  ## figure
+  #print FILE "![membraneSphere](figures/simulation-00300.jpg \"membraneSphere screenshot\")\n";
+  ## table of contents
+  #print FILE "\n**Table of Contents**\n\n";
+  #print FILE $contents;
+  ## info string
+  #print FILE "\n\n";
+  #print FILE "---\n";
+  #print FILE $info;
+  #close(FILE);
 
   # append content of index.md to manual_**.md file
   #$name = $outdir . '/' . "index.md";
@@ -567,8 +568,9 @@ if ( $format =~ /markdown/ ){
   # old format
   #print FILE "- [index.md, 'Home']\n";
   # new format
-  print FILE "- Home: 'index.md'\n";
-  print FILE $pages . "\n";
+  #print FILE "- Home: 'index.md'\n";
+  #print FILE $pages . "\n";
+  print FILE "- User Manual: 'user_manual.md'\n";
   close(FILE);
 
   # info output for mkdocs
