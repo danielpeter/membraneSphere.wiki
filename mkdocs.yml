@@ -1,0 +1,44 @@
+#
+# readthedocs - user manual documentation for membraneSphere
+#
+#
+# !!! this file is automatically created by script ./translate_user_manual_to_markdown.pl !!!
+# for preview and testing, in a terminal go to this wiki/ directory and run:
+#   > mkdocs serve
+# on your local PC, then open a web-browser and go to address:
+#   http://127.0.0.1:8000
+#
+
+# site info
+site_name: membraneSphere
+site_url: https://github.com/danielpeter/membraneSphere
+site_description: Documentation for membraneSphere
+
+repo_url: https://github.com/danielpeter/membraneSphere
+copyright: Copyright &copy; <a href="https://github.com/danielpeter/membraneSphere">membraneSphere</a>
+
+# RTD hardcodes the theme to readthedocs, see: https://github.com/rtfd/readthedocs.org/issues/978
+# but bootstrap would be nicer...
+theme:
+  name: readthedocs
+  logo: 'figures/title_plain5.jpg'
+
+# custom docs path
+docs_dir: ./user_manual
+
+# additional CSS customization
+extra_css: [extra.css]
+
+# output directory for generated html site
+site_dir: ./site
+
+# 'Edit on Github' link
+edit_uri_template: 'wiki/{path_noext}'
+
+
+# site layout
+nav:
+- Home: 'index.md'
+- User manual:
+  - User Manual: 'user_manual.md'
+

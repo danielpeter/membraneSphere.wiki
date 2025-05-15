@@ -1,0 +1,4 @@
+*.html
+*.org
+figures/*.fig*
+figures/*.eps
